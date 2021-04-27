@@ -1,4 +1,4 @@
-**Terms of Use**
+# Terms of Use
 
 By downloading or using the app, these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app. You’re not allowed to copy, or modify the app, any part of the app, or our trademarks in any way. You’re not allowed to attempt to extract the source code of the app, and you also shouldn’t try to translate the app into other languages, or make derivative versions. The app itself, and all the trade marks, copyright, database rights and other intellectual property rights related to it, still belong to Maxim Golokhov.
 
@@ -24,7 +24,28 @@ With respect to Maxim Golokhov’s responsibility for your use of the app, when 
 
 At some point, we may wish to update the app. The app is currently available on iOS – the requirements for system(and for any additional systems we decide to extend the availability of the app to) may change, and you’ll need to download the updates if you want to keep using the app. Maxim Golokhov does not promise that it will always update the app so that it is relevant to you and/or works with the iOS version that you have installed on your device. However, you promise to always accept updates to the application when offered to you, We may also wish to stop providing the app, and may terminate use of it at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must stop using the app, and (if needed) delete it from your device.
 
-**Changes to This Terms and Conditions**
+## Paid Services
+If you choose to subscribe to any of our enhanced, paid services like our Premium Subscriptions, these are the payment and billing terms that apply. Paid services and billing may auto-renew unless you cancel. You may cancel at any time.
+
+### Payment Terms
+We offer certain premium versions of the Services (e.g., Premium Subscriptions) (the “Premium Services”) for a fee. By signing up for and using the Premium Services, you agree to our Terms, and any additional terms and conditions provided here. You also agree to waive your 14-day right of withdrawal at the moment you subscribe to the Premium Services to the maximum extent permitted by applicable law, so that you are able to immediately access them.
+
+The Premium Services provide you ad-free experience. By signing up for and using the Premium Services, including signing up for Free Trials of the Premium Services, you agree to pay any fees or other incurred charges that apply to the Premium Services (such as ongoing subscription fees).
+
+You can choose to pay for the Premium Services on a monthly, six months and annual basis. Unless otherwise stated, all fees due for the Premium Services are payable in advance, and will be billed automatically to the Payment Method at the start of the monthly or annual Premium Service period, as applicable. Unless otherwise stated, Premium Services will auto-renew until you elect to cancel your access to Premium Services. All purchases of Premium Services are final and non-refundable, except at our sole discretion and in accordance with the rules governing each Premium Service.
+
+### Termination or Cancellation of Premium Services
+If you do not pay the fees or charges due for your use of the Premium Services, we may make reasonable efforts to notify you and resolve the issue; however, we reserve the right to disable or terminate your access to the Premium Services (and may do so without notice).
+
+You can cancel the Premium Services at any time. Once you have cancelled your Premium Service and received confirmation, no other changes can be made to your account. The cancellation of a Premium Service will go into effect at the end of your current billing cycle, and you will have the same level of access to the Premium Service through the remainder of such billing cycle. For example, if you are billed on a monthly basis and cancel during a given month, you will be charged for the entirety of that month and maintain access to the Premium Service through the end of that month.
+
+There are no refunds for termination or cancellation of your Premium Service. If you no longer wish to subscribe to a Premium Service, it is your responsibility to cancel your Premium Service in due time, regardless of whether or not you actively use the Premium Service.
+
+### Fee Changes
+To the maximum extent permitted by applicable laws, we may change our prices for Premium Services at any time. We will give you reasonable notice of any such pricing changes by posting the new prices on or through the applicable Premium Service and/or by sending you an email notification. If you do not wish to pay the new prices, you can cancel the applicable Premium Service prior to the change going into effect.
+
+
+## Changes to This Terms and Conditions
 
 I may update our Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Terms and Conditions on this page.
 
@@ -33,5 +54,3 @@ These terms and conditions are effective as of 2021-04-19
 **Contact Us**
 
 If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at hexwer@gmail.com.
-
-This Terms and Conditions page was generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
