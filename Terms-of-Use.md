@@ -42,7 +42,7 @@ You can cancel the Premium Services at any time. Once you have cancelled your Pr
 There are no refunds for termination or cancellation of your Premium Service. If you no longer wish to subscribe to a Premium Service, it is your responsibility to cancel your Premium Service in due time, regardless of whether or not you actively use the Premium Service.
 
 ### Fee Changes
-To the maximum extent permitted by applicable laws, we may change our prices for Premium Services at any time. We will give you reasonable notice of any such pricing changes by posting the new prices on or through the applicable Premium Service and/or by sending you an email notification. If you do not wish to pay the new prices, you can cancel the applicable Premium Service prior to the change going into effect.
+To the maximum extent permitted by applicable laws, we may change our prices for Premium Services at any time. We will give you reasonable notice of any such pricing changes by posting the new prices on or through the applicable Premium Service and/or by sending you a push notification. If you do not wish to pay the new prices, you can cancel the applicable Premium Service prior to the change going into effect.
 
 
 ## Changes to This Terms and Conditions
